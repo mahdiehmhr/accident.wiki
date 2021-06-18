@@ -4,4 +4,4 @@ The average impact force formula used in the app.
 
 `F = v * m / t`
 
-The average impact force formula v2 used to retrieve the time.
+Another form of the average impact force formula used to retrieve the time.
